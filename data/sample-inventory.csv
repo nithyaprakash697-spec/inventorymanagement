@@ -1,0 +1,11 @@
+sku,name,category,price,quantity
+PROD001,Laptop,Electronics,75000.00,25
+PROD002,Mouse,Electronics,1200.00,5
+PROD003,Notebook,Stationery,50.00,100
+PROD004,Pen,Stationery,10.00,200
+PROD005,Keyboard,Electronics,2500.00,3
+PROD006,Monitor,Electronics,18000.00,8
+PROD007,Office Chair,Furniture,8500.00,12
+PROD008,Desk Lamp,Furniture,1500.00,7
+PROD009,Water Bottle,Accessories,450.00,40
+PROD010,Backpack,Accessories,2200.00,15
